@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #212121;
+  background-color: #fff;
+}
+
+/* Шапка */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+.header .container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #2196f3;
+}
+.logo span {
+  color: #000;
+}
+.nav a {
+  margin: 0 15px;
+  color: #212121;
+  text-decoration: none;
+  font-weight: 500;
+}
+.contact a {
+  color: #757575;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* Герой-секція */
+.hero {
+  background: #2f303a;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.btn {
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+}
+
+/* Особливості */
+.features {
+  padding: 60px 0;
+}
+.features .container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+.features h3 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Сервіси */
+.services {
+  padding: 60px 0;
+  text-align: center;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 30px auto 0;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Команда */
+.team {
+  background: #f5f4fa;
+  padding: 60px 0;
+  text-align: center;
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 30px auto 0;
+}
+.member img {
+  width: 100%;
+  border-radius: 6px;
+}
+.member h4 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+.member p {
+  color: #757575;
+}
+
+/* Підвал */
+.footer {
+  background: #2f303a;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+.footer .logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  color: #2196f3;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.footer a {
+  color: #fff;
+  text-decoration: none;
+}
